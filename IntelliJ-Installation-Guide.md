@@ -23,4 +23,4 @@ Run git --version
   * Create associations with java
   * Download and install JRE x86 by jetbrains
   * Take remaining defaults
-* No follow steps in the project [README](README.md)
+* No follow steps in the project [README](/ucb-bar/chisel-template/blob/release/README.mdmd)
