@@ -25,4 +25,15 @@ Run git --version
   * Take remaining defaults
 * Now follow steps in the project [README](/ucb-bar/chisel-template/blob/release/README.md) to build a project.
 * Start IntelliJ
-  * 
+  * From file menu or splash page use "open" project
+  * open will take you to the "*Import project from sbt page*
+    * Make sure Project JDK is 1.8 or higher
+    * Other default settings should be ok
+    * Hit ok
+  * First time through IJ will take a while to initialize everything.
+    * Watch bottom of window status line, wait until processes running message goes away
+  * Using Project menu navigate to <project name>/src/test/scala/gcd
+  * Open GCDUnitTest.scala
+  * Go to line with "Basic test using Driver.execute"
+  * Right click on that line and highlight `Run GCDTester.Basic test` and click
+  * This should execute a simple test.
